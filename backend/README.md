@@ -1,6 +1,6 @@
 # NGBCL backend
 
-Spring Boot 3.5.15 · Java 21 · PostgreSQL 16 · Flyway · Spring Security (JWT access token + rotating httpOnly refresh cookie, Argon2id) · STOMP WebSockets · springdoc OpenAPI.
+Spring Boot 4.2.0 (Spring Framework 7.1, Spring Security 7.2, Hibernate 7.4, Jackson 3) · Java 21 · PostgreSQL 16 · Flyway · Spring Security (JWT access token + rotating httpOnly refresh cookie, Argon2id) · STOMP WebSockets · springdoc OpenAPI.
 
 ```bash
 docker compose -f ../docker-compose.yml up -d        # PostgreSQL

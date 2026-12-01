@@ -16,8 +16,10 @@ in chat. Times below are Sri Lanka time unless marked UTC.
 
 ## 1. Oracle Cloud VM
 
-1. Create an **Ampere A1** instance (Always Free allows up to 4 OCPU / 24 GB in total): image **Ubuntu 24.04**,
-   2 OCPU / 12 GB is plenty. Add your **public** SSH key only. Use a **reserved public IP** so the address never changes.
+1. Create an **Ampere A1** instance (Always Free allows up to 4 OCPU / 24 GB in total) in your **home region**:
+   image **Ubuntu 24.04**, 2 OCPU / 12 GB is plenty, boot volume ≤ 100 GB at the default *Balanced* performance.
+   Add your **public** SSH key only. Keep the default **ephemeral** public IP (free) — `scripts/duckdns.sh` keeps the
+   DuckDNS name pointing at it if it ever changes. Only create resources marked *Always Free-eligible*.
 2. VCN → Security List → add ingress rules for TCP **80** and **443** (and UDP 443) from `0.0.0.0/0`. SSH (22) is
    already open; restrict it to your own IP if you can.
 3. SSH in and run the one-time setup:

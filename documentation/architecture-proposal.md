@@ -17,7 +17,7 @@
 | D6 | Organiser logo | Mighty Sharks Battalion logo from `images.jpg` (447 px, raster) — used in footer and auction display. A larger/vector original would be better when available. |
 | D7 | Sponsorship proposal link | **Hidden** until a PDF is supplied. |
 | D8 | Source media | Moved to `design/source-assets/` (raw video, square still, logo sources). |
-| D9 | Versions | Next.js **16.4** (Cache Components, `proxy.ts`), React 19.3; **Spring Boot 3.5.15** (actively patched 3.5 line, Spring Security 6.5) on Java 21. Upgrade to Boot 4.x is a contained follow-up once the build runs in CI. |
+| D9 | Versions | Next.js **16.4** (Cache Components, `proxy.ts`), React 19.3; **Spring Boot 4.2.0** on Java 21 (upgraded from 3.5.15 before launch: Spring Framework 7.1, Spring Security 7.2, Hibernate 7.4, Jackson 3 run with `spring.jackson.use-jackson2-defaults`, Testcontainers 2, springdoc 3.2). |
 | D10 | Fonts | Self-hosted woff2 (OFL, from Fontsource) via `next/font/local` — no build-time dependency on Google Fonts. |
 
 
