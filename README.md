@@ -6,7 +6,7 @@ Official platform for the **Next Gen Badminton Champions League 1.0**, presented
 | Folder | What it is |
 | --- | --- |
 | `frontend/` | Next.js 16 + React 19 + TypeScript — public site, admin portal, auctioneer console, auction display, scorer console |
-| `backend/` | Spring Boot 3.5 (Java 21) modular monolith — REST + STOMP WebSockets, PostgreSQL, Flyway, Spring Security |
+| `backend/` | Spring Boot 4.2 (Java 21) modular monolith — REST + STOMP WebSockets, PostgreSQL, Flyway, Spring Security |
 | `design/` | Claude Design export (source of truth for visuals), source media in `design/source-assets/` |
 | `documentation/` | SRS (source of truth for functionality), UI/UX brief, architecture proposal |
 

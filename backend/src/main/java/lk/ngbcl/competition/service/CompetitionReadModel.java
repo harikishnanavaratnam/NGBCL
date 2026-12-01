@@ -1,7 +1,7 @@
 package lk.ngbcl.competition.service;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.JacksonException;
+import tools.jackson.databind.ObjectMapper;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -360,7 +360,7 @@ public class CompetitionReadModel {
                 f.getMatchesWonA(), f.getMatchesWonB(), f.getResult());
         try {
             return json.writeValueAsString(p);
-        } catch (JsonProcessingException e) {
+        } catch (JacksonException e) {
             throw new IllegalStateException(e);
         }
     }
@@ -385,7 +385,7 @@ public class CompetitionReadModel {
                 anyPublished = true;
                 try {
                     list.add(json.readValue(f.getPublishedSnapshot(), PublicFixture.class));
-                } catch (JsonProcessingException e) {
+                } catch (JacksonException e) {
                     throw new IllegalStateException(e);
                 }
             }
